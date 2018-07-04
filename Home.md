@@ -21,7 +21,9 @@ PROS
  - can speed up project development
  - often comes with pre-written integration layer for third-party components (sometimes this even works ;-) )
  - I actually like FreeRTOS!
+
 CONS
+
  - methods are "as-is", may or not be a good fit for the problem/mind-set at hand
  - solution is (necessarily ?) sub-optimal for robustness and generality reasons
  - RTOS scheduling comes with it's own problems in synchronicity and event sequencing without very careful application 
